@@ -1,0 +1,18 @@
+# Core (required)
+fastapi
+uvicorn
+pydantic
+pymysql
+requests
+beautifulsoup4
+lxml
+pandas
+openpyxl
+pdfplumber
+python-multipart
+
+# Optional - spoc_engine.py uses these when installed
+# PyMuPDF          # faster reading of big PDFs (import fitz)
+# pytesseract      # OCR of scanned pages (needs the Tesseract program installed)
+# Pillow
+# playwright       # JavaScript-heavy college sites (then: playwright install chromium)
